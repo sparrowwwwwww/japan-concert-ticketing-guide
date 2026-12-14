@@ -1,0 +1,68 @@
+# Japan Concert Ticketing & Stadium Compatibility Matrix (2026–2027 Open Dataset)
+
+An open, structured reference dataset maintained by **[TIXVOY Research](https://tixvoy.com/en)** documenting overseas fan eligibility, `+81` SMS verification barriers, credit card acceptance, digital ticket transfer rules, and dome/stadium seating mechanics across Japan's live entertainment ecosystem.
+
+- **Machine-Readable Data:**
+  - [`data/ticketing_platforms_2027.json`](data/ticketing_platforms_2027.json) — 6 major Japanese ticketing platforms & e-ticket apps
+  - [`data/ticketing_platforms_2027.csv`](data/ticketing_platforms_2027.csv) — Flat CSV matrix for researchers & developers
+  - [`data/japan_major_venues_seating.json`](data/japan_major_venues_seating.json) — Capacities, bowl tiers, gate-assignment mechanics, and transit bottlenecks for Japan's top stadiums and domes
+
+---
+
+## 1. 2026–2027 Japan Ticketing Platforms: Overseas Fan Compatibility Matrix
+
+Unlike Western first-come-first-served queues with dynamic pricing, major concerts in Japan rely on multi-round fixed-price lotteries (*Chusen* / `抽選`) and strict anti-scalping mobile authentication.
+
+| Platform / App | `+81` Phone Required? | Overseas Credit Card | Ticket Format | Companion Transfer (`同行者分配`) | Score | Deep-Dive Guide |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- |
+| **Konbini Paper Ticket** (`7-Eleven` / `Lawson Loppi` / `FamilyMart`) | **No** (at store redemption) | Cash in JPY at counter / Global FC checkout | Physical security paper ticket | Flexible physical handoff (unless lead FC ID check applies) | **5 / 5** | [Konbini Pickup Guide](https://tixvoy.com/en/articles/japan-konbini-ticket-pickup-guide) |
+| **AnyPASS** (`エニーパス`) | **No** (supports `+1`, `+44`, `+82`, `+86`, `+886`, `+852`, etc.) | Depends on primary seller (`mu-mo`, `Weverse`, `Pia`) | Dynamic QR smartphone app | **Parent ticket (`母券`) locked** to buyer's phone; **Child tickets (`子券`) transferable** globally | **4 / 5** | [AnyPASS App Guide](https://tixvoy.com/en/articles/japan-anypass-app-guide) |
+| **ticket board** (`チケボ` / `LIVE QR Plus`) | **No** (select *Other than Japan* residence) | Yes (3D Secure Visa / Mastercard / JCB on global tours) | `LIVE QR Plus` app | Companion must hold a free `ticket board` account prior to distribution | **4 / 5** | [ticket board & LIVE QR Plus Guide](https://tixvoy.com/en/articles/japan-ticket-board-live-qr-plus-guide) |
+| **Ticket Pia & MOALA** (`チケットぴあ`) | **Yes** for domestic Pia account (`+81` caller-ID voice auth); **No** for MOALA URL recipient | Inbound English pages accept 3DS2 overseas cards | `MOALA Ticket` browser stamp / app or Cloak paper | Cloak distribution URL lets companions claim sub-tickets without `+81` SMS | **4 / 5** | [Electronic Ticket Guide](https://tixvoy.com/en/articles/japan-electronic-ticket-guide) |
+| **Lawson Ticket** (`ローチケ`) | **Yes** for standard WEB account & e-ticket app; **No** on Weverse Global FC special pages | Global FC pages accept overseas cards; Japan FC rounds often require in-store Loppi cash | Lawson e-Ticket app or Loppi paper ticket | Paper tickets handed physically; e-tickets bind companion phone number | **3 / 5** | [Japan Platforms Overview](https://tixvoy.com/en/articles/japan-ticket-platforms-guide-2026) |
+| **e+ (eplus) & Suma-Chike** (`イープラス` / `スマチケ`) | **Yes** (`+81` SMS + active SIM match inside domestic app); **No** on `ib.eplus.jp` inbound portal | `ib.eplus.jp` accepts foreign cards; domestic `eplus.jp` rejects most non-JP issuers | SIM-locked `Suma-Chike` app, konbini paper, or inbound QR | Domestic Suma-Chike requires verified `e+` account or simultaneous entry | **2 / 5** | [e+ (eplus) Complete Guide](https://tixvoy.com/en/articles/eplus-ticket-guide) |
+
+> **Phone Verification Reference:** For technical details on why `050` VoIP numbers fail SMS/voice caller-ID checks and how international visitors legally navigate `+81` requirements, see the [Japan Concert Phone Number Guide](https://tixvoy.com/en/articles/japan-concert-tickets-phone-number-guide).
+
+---
+
+## 2. Major Japanese Stadiums & Domes: Gate vs. Seat Assignment Mechanics
+
+In Japan, winning a ticket lottery (`当選`) confirms your **price tier** (`SS`, `VIP`, `S`, `Annotated Specified Seat / 注釈付指定席`), **not your exact row and seat**. Most dome and stadium productions reveal only an **Entry Gate (`入場ゲート`)** 3–7 days before the show and issue exact seat coordinates at or shortly before entry.
+
+| Venue | City | Concert Capacity | Tier Architecture | Key Operational Note |
+| :--- | :--- | :---: | :--- | :--- |
+| **MUFG Stadium (Japan National Stadium)** | Tokyo | ~67,750 | Pitch (`Arena`) + 1st / 2nd / 3rd Bowl Stands | Open-air stadium (`360°` center-stage tours reach ~65k–70k/night); 3 rail lines disperse crowds efficiently. |
+| **Nissan Stadium** | Yokohama | ~72,000 | Pitch (`Arena`) + 1st & 2nd Tier Stands | Largest stadium capacity in Japan; allow 60–90 min post-show crowd control buffer to Shin-Yokohama Shinkansen. |
+| **Tokyo Dome** | Tokyo | ~55,000 | `Arena`, `1st Stand` (Lower), `Balcony`, `2nd Stand` (Upper) | Gates `11` / `25` historically skew Arena & Lower Bowl; Gates `40` / `41` skew `2nd Stand` ([Tokyo Dome Venue Guide](https://tixvoy.com/en/articles/tokyo-dome-concert-venue-guide)). |
+| **Daiwa House Premist Dome (Sapporo Dome)** | Sapporo | ~53,000 | `Arena` + Single Continuous Bowl Stand | Served by a single subway station (`Fukuzumi`, Toho Line) — budget 60–90 min post-concert exit time. |
+| **Kyocera Dome Osaka** | Osaka | ~50,000 | `Arena`, `Lower Stand (下段)`, `Vista (6F–8F)`, `Upper Stand (上段)` | Gates `1/3/4/6` serve main concourse; Gates `10/11` frequently route Upper Stand seating. |
+| **Vantelin Dome Nagoya** | Nagoya | ~49,000 | `Arena`, `Lower Stand`, `Prime Box (4F)`, `Panorama (5F)` | 15-min covered skywalk from `Nagoya Dome-mae Yada` subway station. |
+| **Mizuho PayPay Dome Fukuoka** | Fukuoka | ~48,000 | `Arena`, `Lower/Upper Bowl`, `Field Seats`, `Super Box` | Use `Tojinmachi` subway walk (15 min) or direct Nishitetsu shuttle buses to Hakata/Tenjin. |
+| **K-Arena Yokohama** | Yokohama | 20,033 | `Level 1` (Arena), `Level 3`, `Level 5`, `Level 7` | Purpose-built fan-shaped music arena where every seat faces forward; use the new pedestrian bridge to Yokohama Station. |
+
+---
+
+## 3. Japan's Ticket Anti-Scalping Law (`チケット不正転売禁止法`) & Buyer Safety
+
+Japan's **Act on Ensuring Appropriate Distribution of Entertainment Tickets** (effective June 14, 2019) regulates unauthorized commercial resale above face value for designated identifiable tickets while distinguishing primary lottery failures, official face-value trade windows (`公式リセール`), and companion sub-ticket rules.
+
+- [Complete Foreigner's Guide to Buying Japan Concert Tickets](https://tixvoy.com/en/articles/japan-concert-tickets-foreigners-guide)
+- [How Japan's Concert Ticket Lottery (`抽選`) Works](https://tixvoy.com/en/articles/japan-concert-ticket-lottery-guide)
+- [Japan Concert Ticket Pricing & Fee Breakdown](https://tixvoy.com/en/articles/japan-concert-ticket-pricing-deep-analysis)
+- [Japan Ticket Resale Law & Overseas Buyer Safety Guide](https://tixvoy.com/en/articles/japan-ticket-resale-legal-guide)
+
+---
+
+## 4. Multilingual Guides (`EN` · `KO` · `JA` · `ZH`)
+
+- **English:** [TIXVOY Japan Live Events & Overseas Ticketing Hub](https://tixvoy.com/en) · [Foreigner's Ticketing Guide](https://tixvoy.com/en/articles/japan-concert-tickets-foreigners-guide)
+- **한국어 (Korean):** [TIXVOY 일본 콘서트 티켓 플랫폼](https://tixvoy.com/ko) · [외국인 일본 콘서트 티켓 예매 완벽 가이드](https://tixvoy.com/ko/articles/japan-concert-tickets-foreigners-guide) · [이플러스(e+) 예매 가이드](https://tixvoy.com/ko/articles/eplus-ticket-guide)
+- **日本語 (Japanese):** [TIXVOY ライブ・コンサートチケットガイド](https://tixvoy.com/ja) · [日本の主要プレイガイド徹底比較](https://tixvoy.com/ja/articles/japan-ticket-platforms-guide-2026)
+- **中文 (Chinese):** [TIXVOY 日本演唱会门票与海外购票指南](https://tixvoy.com/zh) · [外国人买日本演唱会门票全攻略](https://tixvoy.com/zh/articles/japan-concert-tickets-foreigners-guide)
+
+---
+
+## License & Citation
+
+Released under the [MIT License](LICENSE). Researchers, travel writers, and developers are free to cite or fork this dataset with attribution to **TIXVOY Research (`https://tixvoy.com`)**.

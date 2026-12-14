@@ -1,0 +1,99 @@
+{
+  "dataset": "Japan Major Concert Stadiums & Domes Seating Mechanics (2026-2027)",
+  "version": "2026.12",
+  "license": "MIT",
+  "maintainer": {
+    "organization": "TIXVOY Research",
+    "url": "https://tixvoy.com/en/articles/japan-concert-tickets-foreigners-guide"
+  },
+  "venues": [
+    {
+      "id": "mufg_national_stadium",
+      "name_en": "MUFG Stadium (Japan National Stadium)",
+      "name_ja": "MUFGスタジアム（国立競技場）",
+      "city": "Tokyo",
+      "capacity_concert": 67750,
+      "venue_type": "Open-Air Stadium",
+      "levels": "Pitch (Arena) + 3 Bowl Tiers (1st/Lower, 2nd/Middle, 3rd/Upper Stand)",
+      "seat_assignment_timing": "Gate announced 3-7 days prior; exact row/seat revealed on digital ticket or gate entry slip on show day for major tours.",
+      "nearest_stations": ["Kokuritsu-Kyogijo (Toei Oedo Line)", "Sendagaya / Shinanomachi (JR Chuo-Sobu Line)", "Gaiemmae (Tokyo Metro Ginza Line)"]
+    },
+    {
+      "id": "tokyo_dome",
+      "name_en": "Tokyo Dome",
+      "name_ja": "東京ドーム",
+      "city": "Tokyo",
+      "capacity_concert": 55000,
+      "venue_type": "Indoor Dome",
+      "levels": "Arena Floor, 1st Stand (Lower Bowl), Balcony (Excite/VIP), 2nd Stand (Upper Bowl, Gates 40-41 common)",
+      "seat_assignment_timing": "Gate number (e.g., Gate 11, 22, 25, 40, 41) shown at ticket issuance; Gate 11/25 skews Arena/1st Stand while Gate 40/41 skews 2nd Stand, though randomized mixes apply.",
+      "nearest_stations": ["Suidobashi (JR / Toei Mita Line)", "Korakuen (Marunouchi / Namboku Line)", "Kasuga (Oedo Line)"]
+    },
+    {
+      "id": "nissan_stadium",
+      "name_en": "Nissan Stadium",
+      "name_ja": "日産スタジアム",
+      "city": "Yokohama",
+      "capacity_concert": 72000,
+      "venue_type": "Open-Air Stadium",
+      "levels": "Arena Pitch, 1st Tier Stand (East/West/North/South), 2nd Tier Stand",
+      "seat_assignment_timing": "East/West Gate indicated ahead of show day; allow 60-90 minutes post-show egress buffer to Shin-Yokohama or Kozukue Station.",
+      "nearest_stations": ["Kozukue (JR Yokohama Line)", "Shin-Yokohama (Shinkansen / JR / Subway)"]
+    },
+    {
+      "id": "kyocera_dome_osaka",
+      "name_en": "Kyocera Dome Osaka",
+      "name_ja": "京セラドーム大阪",
+      "city": "Osaka",
+      "capacity_concert": 50000,
+      "venue_type": "Indoor Dome",
+      "levels": "Arena Floor, Lower Stand (下段), Vista Balcony Levels (6F-8F), Upper Stand (上段)",
+      "seat_assignment_timing": "Gate numbers (Gates 1, 3, 4, 6, 10, 11) indicate entry concourse; Upper Stand often enters via Gates 10/11 or 2F outer ring.",
+      "nearest_stations": ["Dome-mae Chiyozaki (Nagahori Tsurumi-ryokuchi Line)", "Dome-mae (Hanshin Namba Line)", "Taisho (JR Osaka Loop Line)"]
+    },
+    {
+      "id": "premist_dome_sapporo",
+      "name_en": "Daiwa House Premist Dome (Sapporo Dome)",
+      "name_ja": "大和ハウス プレミストドーム（札幌ドーム）",
+      "city": "Sapporo",
+      "capacity_concert": 53000,
+      "venue_type": "Indoor Dome",
+      "levels": "Arena Floor + Single Continuous Bowl Stand (North/South/East/West gates)",
+      "seat_assignment_timing": "Single-subway bottleneck at Fukuzumi Station (Toho Line): expect 60-90 minutes exit queue after full-capacity shows.",
+      "nearest_stations": ["Fukuzumi (Sapporo Municipal Subway Toho Line)"]
+    },
+    {
+      "id": "vantelin_dome_nagoya",
+      "name_en": "Vantelin Dome Nagoya",
+      "name_ja": "バンテリンドーム ナゴヤ",
+      "city": "Nagoya",
+      "capacity_concert": 49000,
+      "venue_type": "Indoor Dome",
+      "levels": "Arena Floor, 1st/3rd Base Lower Stand, Prime Box (4F), Panorama Upper Stand (5F)",
+      "seat_assignment_timing": "Gates 1-8 route concourse flow; Gates 2 and 7 frequently serve Arena access alongside Lower Stand.",
+      "nearest_stations": ["Nagoya Dome-mae Yada (Meijo Subway Line / Yutorito Line)", "Ozone (JR Chuo Line)"]
+    },
+    {
+      "id": "paypay_dome_fukuoka",
+      "name_en": "Mizuho PayPay Dome Fukuoka",
+      "name_ja": "みずほPayPayドーム福岡",
+      "city": "Fukuoka",
+      "capacity_concert": 48000,
+      "venue_type": "Indoor Retractable-Roof Dome",
+      "levels": "Arena Floor, Lower/Upper Bowl Stand, Coca-Cola Seat (Field-level), Super Box Suites",
+      "seat_assignment_timing": "15-minute walk from Tojinmachi Subway Station or direct Nishitetsu shuttle buses from Tenjin/Hakata.",
+      "nearest_stations": ["Tojinmachi (Fukuoka City Subway Kuko Line)"]
+    },
+    {
+      "id": "k_arena_yokohama",
+      "name_en": "K-Arena Yokohama",
+      "name_ja": "Kアリーナ横浜",
+      "city": "Yokohama",
+      "capacity_concert": 20033,
+      "venue_type": "Purpose-Built Music Arena",
+      "levels": "Level 1 (Arena Floor), Level 3 (Lower Amphitheater), Level 5 (Middle Amphitheater), Level 7 (Upper Amphitheater)",
+      "seat_assignment_timing": "Every seat faces forward toward the stage in a fan-shaped acoustic bowl; use the new pedestrian deck to Yokohama Station.",
+      "nearest_stations": ["Yokohama Station (East Exit)", "Shin-Takashima (Minatomirai Line)"]
+    }
+  ]
+}

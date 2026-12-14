@@ -1,0 +1,84 @@
+{
+  "dataset": "Japan Concert Ticketing Overseas Compatibility Matrix (2026-2027)",
+  "version": "2026.12",
+  "license": "MIT",
+  "maintainer": {
+    "organization": "TIXVOY Research",
+    "url": "https://tixvoy.com/en",
+    "guide_url": "https://tixvoy.com/en/articles/japan-ticket-platforms-guide-2026"
+  },
+  "platforms": [
+    {
+      "id": "lawson_ticket",
+      "name_en": "Lawson Ticket (L-tike)",
+      "name_ja": "ローソンチケット（ローチケ）",
+      "requires_jp_phone_for_general_account": true,
+      "overseas_fanclub_special_pages_available": true,
+      "sms_or_voice_verification": "Required (+81 070/080/090) for standard Lawson WEB accounts and Lawson e-Ticket App; special Global Fanclub pages (e.g., Weverse Global lottery) bypass +81 SMS and issue Loppi / counter paper tickets.",
+      "overseas_credit_card_support": "Partial (Global FC special pages accept overseas Visa/Mastercard/JCB; domestic Japan FC rounds often require in-store Lawson/Ministop Loppi cash payment within 3-4 days).",
+      "delivery_formats": ["Lawson e-Ticket App", "Loppi In-Store Paper Ticket (Lawson / Ministop)"],
+      "companion_ticket_transfer": "Paper tickets can be handed physically unless lead-applicant ID check applies; e-tickets require companion phone binding prior to entry.",
+      "overseas_friendliness_score_out_of_5": 3
+    },
+    {
+      "id": "ticket_pia_moala",
+      "name_en": "Ticket Pia & MOALA Pocket",
+      "name_ja": "チケットぴあ / MOALA Ticket",
+      "requires_jp_phone_for_general_account": true,
+      "overseas_fanclub_special_pages_available": true,
+      "sms_or_voice_verification": "Standard Pia membership requires +81 caller-ID voice authentication (050 IP numbers blocked). Inbound English Pia sales and URL-distributed MOALA Ticket sub-tickets do not require +81 SMS on the recipient device.",
+      "overseas_credit_card_support": "Partial (3D Secure 2.0 overseas cards accepted on inbound pages; domestic Pia accounts frequently reject non-Japanese issuers).",
+      "delivery_formats": ["MOALA Ticket (Browser Stamp / MOALA Pocket App)", "7-Eleven / FamilyMart Cloak Paper Ticket"],
+      "companion_ticket_transfer": "Cloak distribution URL allows transferring companion sub-tickets cleanly without the recipient needing a Japanese phone number.",
+      "overseas_friendliness_score_out_of_5": 4
+    },
+    {
+      "id": "eplus_sumachike",
+      "name_en": "e+ (eplus) & Suma-Chike",
+      "name_ja": "イープラス（e+）/ スマチケ",
+      "requires_jp_phone_for_general_account": true,
+      "overseas_fanclub_special_pages_available": true,
+      "sms_or_voice_verification": "Strictest domestic verification: requires +81 SMS + SIM number match inside the e+ app for Suma-Chike downloads. Separate e+ Overseas English portal (ib.eplus.jp) accepts international buyers without +81 SMS (typically festival wristbands or 7-Eleven/venue pickup).",
+      "overseas_credit_card_support": "ib.eplus.jp accepts overseas Visa/Mastercard; domestic eplus.jp blocks most foreign cards.",
+      "delivery_formats": ["Suma-Chike (e+ App SIM-locked)", "7-Eleven / FamilyMart Paper Ticket", "ib.eplus.jp QR / Will-Call"],
+      "companion_ticket_transfer": "Suma-Chike companion tickets require the recipient to also hold a verified e+ account unless Simultaneous Entry with the purchaser is used.",
+      "overseas_friendliness_score_out_of_5": 2
+    },
+    {
+      "id": "anypass",
+      "name_en": "AnyPASS",
+      "name_ja": "AnyPASS（エニーパス）",
+      "requires_jp_phone_for_general_account": false,
+      "overseas_fanclub_special_pages_available": true,
+      "sms_or_voice_verification": "Supports global SMS numbers (+1, +44, +82, +86, +886, +852, +65, etc.) during AnyPASS app setup. Critical rule: the phone number authenticated in AnyPASS MUST match the exact phone number entered on the ticket purchase form (e.g., mu-mo / Ticket Pia / Lawson).",
+      "overseas_credit_card_support": "Depends on upstream seller (mu-mo TICKET Global and Weverse/SM Global packages accept international cards).",
+      "delivery_formats": ["AnyPASS Dynamic QR App"],
+      "companion_ticket_transfer": "Parent ticket (母券) cannot be transferred to another phone; companion child tickets (子券) can be distributed easily to an overseas phone running AnyPASS.",
+      "overseas_friendliness_score_out_of_5": 4
+    },
+    {
+      "id": "ticketboard",
+      "name_en": "ticket board (tickebo)",
+      "name_ja": "ticket board（チケボ）",
+      "requires_jp_phone_for_general_account": false,
+      "overseas_fanclub_special_pages_available": true,
+      "sms_or_voice_verification": "Allows overseas registration (select 'Other than Japan' residence) with international phone numbers and passport verification on supported tours.",
+      "overseas_credit_card_support": "Accepts major 3D Secure international Visa/Mastercard/JCB cards on most global-enabled events.",
+      "delivery_formats": ["LIVE QR Plus App"],
+      "companion_ticket_transfer": "Companion tickets distributed via email/ticket board account; every attendee must register their own ticket board account.",
+      "overseas_friendliness_score_out_of_5": 4
+    },
+    {
+      "id": "konbini_paper_ticket",
+      "name_en": "7-Eleven / Lawson / FamilyMart Paper Ticket",
+      "name_ja": "コンビニ紙チケット発券（セブン-イレブン / ローソン / ファミリーマート）",
+      "requires_jp_phone_for_general_account": false,
+      "overseas_fanclub_special_pages_available": true,
+      "sms_or_voice_verification": "No smartphone SIM lock at redemption. Printed at store cashier or Loppi/FamiPort kiosk using the 10-to-13 digit pickup number (引換票番号 / 予約番号) plus the registered phone number.",
+      "overseas_credit_card_support": "In-store payment accepts cash (JPY) at any konbini register.",
+      "delivery_formats": ["Physical Thermal Security Paper Ticket"],
+      "companion_ticket_transfer": "Highest flexibility unless lead-member Fanclub ID verification (本人確認) is enforced at the stadium gate.",
+      "overseas_friendliness_score_out_of_5": 5
+    }
+  ]
+}
