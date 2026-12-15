@@ -1,0 +1,30 @@
+[
+  {
+    "festival": "Fuji Rock Festival 2027",
+    "region": "Naeba Ski Resort, Niigata",
+    "overseas_channel": "ib.eplus.jp / Official English Shop (Visa/MC/Alipay)",
+    "plus81_phone_required": false,
+    "pickup_method": "QR confirmation exchanged on-site for festival wristband (no domestic SIM required)"
+  },
+  {
+    "festival": "Summer Sonic 2027 (Tokyo & Osaka)",
+    "region": "ZOZO Marine Stadium & Makuhari Messe / Expo '70 Commemorative Park",
+    "overseas_channel": "ib.eplus.jp & Official International Allocations",
+    "plus81_phone_required": false,
+    "pickup_method": "International QR voucher or 7-Eleven / FamilyMart Multi-Copy paper ticket exchanged for wristband"
+  },
+  {
+    "festival": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027",
+    "region": "K-Arena Yokohama, Yokohama Red Brick Warehouse, KT Zepp Yokohama (Apr 3-4, 2027)",
+    "overseas_channel": "e+ (eplus) Round 1 Lottery (Dec 15, 2026 - Jan 11, 2027 JST) & All-Venue Wristband (16,000 JPY)",
+    "plus81_phone_required": true,
+    "pickup_method": "Domestic e+ lottery requires +81 account; overseas fans rely on inbound general release or verified paper/companion tickets"
+  },
+  {
+    "festival": "rockin'on sonic 2027",
+    "region": "Makuhari / Ariake Tokyo Bay",
+    "overseas_channel": "Official Inbound Page / Ticket Pia & e+",
+    "plus81_phone_required": false,
+    "pickup_method": "Inbound English voucher or konbini paper pickup"
+  }
+]

@@ -5,6 +5,7 @@ An open, structured reference dataset maintained by **[TIXVOY Research](https://
 - **Machine-Readable Data:**
   - [`data/ticketing_platforms_2027.json`](data/ticketing_platforms_2027.json) — 6 major Japanese ticketing platforms & e-ticket apps
   - [`data/ticketing_platforms_2027.csv`](data/ticketing_platforms_2027.csv) — Flat CSV matrix for researchers & developers
+  - [`data/japan_music_festivals_2027.json`](data/japan_music_festivals_2027.json) — Overseas ticketing & wristband pickup rules for Fuji Rock, Summer Sonic, CENTRAL 2027 Yokohama, and rockin'on sonic
   - [`data/japan_major_venues_seating.json`](data/japan_major_venues_seating.json) — Capacities, bowl tiers, gate-assignment mechanics, and transit bottlenecks for Japan's top stadiums and domes
 
 ---
