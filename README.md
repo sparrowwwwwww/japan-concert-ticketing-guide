@@ -73,3 +73,18 @@ Japan's **Act on Ensuring Appropriate Distribution of Entertainment Tickets** (e
 ## License & Citation
 
 Released under the [MIT License](LICENSE). Researchers, travel writers, and developers are free to cite or fork this dataset with attribution to **TIXVOY Research (`https://tixvoy.com`)**.
+
+
+## 2027 Major Japan Stadium, Dome & Festival Reference (Updated Dec 15, 2026)
+
+| Tour / Festival | 2027 Japan Dates & Venues | Primary Playguide / Overseas Notes | Live Hub / Guide |
+| :--- | :--- | :--- | :--- |
+| **BTS (`ARIRANG` Japan Added Shows)** | Sapporo Premist Dome (2 nights) + **MUFG Stadium** Tokyo (7 nights) | JPFC Round 1/2 (`l-tike.com`) + Global Membership (`l-tike.com/st1/` -> Loppi pickup) | [Lottery Timeline Guide](https://tixvoy.com/en/news/japan-concert-ticket-lottery-guide) |
+| **CENTRAL 2027 Curated by THE FIRST TAKE** | Apr 3–4, 2027 · K-Arena Yokohama + 4 venues (TXT, Lilas Ikuta, ZICO, Nogizaka46) | `e+` Round 1 lottery (Dec 15 – Jan 11 JST); ¥16,000 all-venue wristband | [e+ Overseas Guide](https://tixvoy.com/en/news/eplus-ticket-guide) |
+| **Bruno Mars (`The Romantic Tour`)** | 5-Dome Japan Run (Tokyo, Osaka, Nagoya, Fukuoka, Sapporo) | Regional domes trade 40%–65% below Tokyo weekend resale floor | [Bruno Mars Japan Tour](https://tixvoy.com/en/shows/bruno-mars-the-romantic-tour-in-japan) |
+| **Maroon 5 (`Asia 2027 in Tokyo`)** | Jan 30, Jan 31 & Feb 2, 2027 · Tokyo Dome | Tier price inversion observed on Jan 31 Sunday (`S Reserved` below `A Reserved`) | [Maroon 5 Tokyo Dome](https://tixvoy.com/en/shows/maroon-5-asia-2027) |
+| **TXT / &TEAM / MISIA / Vaundy** | Nationwide 2026–2027 Japan Dome & Arena Tours | Mix of AnyPASS companion transfers & 7-Eleven / FamilyMart Multi-Copy paper tickets | [Foreigner Buying Guide](https://tixvoy.com/en/news/japan-concert-tickets-foreigners-guide) |
+
+### Legal & Safety Note (`チケット不正転売禁止法` Compliance for Overseas Fans)
+1. **Primary Channels First**: Always check official artist fanclubs, inbound English allocations, and authorized face-value trade (`Tixplus Trade` / `チケトレ`) first.
+2. **Delivery & ID Verification**: When using secondary marketplaces, verify before checkout whether a listing is a **konbini paper voucher (`57.1%` of 2026–2027 listings)**, a **transferable child e-ticket** (`AnyPASS` / `MOALA`), or **accompany-entry (`同行`)**, and never send unprotected bank/DM transfers without post-event escrow protection.
