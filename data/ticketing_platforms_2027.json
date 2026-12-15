@@ -69,6 +69,18 @@
       "overseas_friendliness_score_out_of_5": 4
     },
     {
+      "id": "rakuten_ticket",
+      "name_en": "Rakuten Ticket",
+      "name_ja": "楽天チケット",
+      "requires_jp_phone_for_general_account": true,
+      "overseas_fanclub_special_pages_available": true,
+      "sms_or_voice_verification": "Domestic Rakuten Ticket smartphone app requires +81 SMS verification; event-specific English inbound pages allow overseas checkout without domestic app SIM lock.",
+      "overseas_credit_card_support": "Accepts overseas Visa/Mastercard on designated inbound pages; domestic Japanese catalog varies by issuer.",
+      "delivery_formats": ["Rakuten Ticket App", "7-Eleven / FamilyMart Multi-Copy Paper Ticket"],
+      "companion_ticket_transfer": "Lead ticket locked on domestic app orders; verify event-specific inbound pickup terms.",
+      "overseas_friendliness_score_out_of_5": 3
+    },
+    {
       "id": "konbini_paper_ticket",
       "name_en": "7-Eleven / Lawson / FamilyMart Paper Ticket",
       "name_ja": "コンビニ紙チケット発券（セブン-イレブン / ローソン / ファミリーマート）",
