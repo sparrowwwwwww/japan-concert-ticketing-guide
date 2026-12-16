@@ -1,8 +1,11 @@
 # Japan Concert Ticketing & Stadium Compatibility Matrix (2026–2027 Open Dataset)
 
-An open, structured reference dataset maintained by **[TIXVOY Research](https://tixvoy.com/en)** documenting overseas fan eligibility, `+81` SMS verification barriers, credit card acceptance, digital ticket transfer rules, and dome/stadium seating mechanics across Japan's live entertainment ecosystem.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264016.svg)](https://doi.org/10.5281/zenodo.25264016)
 
-- **Machine-Readable Data:**
+An open, structured reference dataset maintained by **[TIXVOY Research](https://tixvoy.com/en)** (archived on CERN Zenodo at [`10.5281/zenodo.25264016`](https://zenodo.org/records/25264016)) documenting overseas fan eligibility, `+81` SMS verification barriers, credit card acceptance, digital ticket transfer rules, and dome/stadium seating mechanics across Japan's live entertainment ecosystem.
+
+- **Machine-Readable Data & Press Study:**
+  - [`price-study-2027.html`](https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/price-study-2027.html) & [`data/japan_concert_price_spread_2027.json`](data/japan_concert_price_spread_2027.json) — 7,474-listing empirical study of regional dome price spreads (`-38.2%` to `-65.6%`) & Sunday Shinkansen discounts (`-62.6%`)
   - [`data/ticketing_platforms_2027.json`](data/ticketing_platforms_2027.json) — 6 major Japanese ticketing platforms & e-ticket apps
   - [`data/ticketing_platforms_2027.csv`](data/ticketing_platforms_2027.csv) — Flat CSV matrix for researchers & developers
   - [`data/japan_music_festivals_2027.json`](data/japan_music_festivals_2027.json) — Overseas ticketing & wristband pickup rules for Fuji Rock, Summer Sonic, CENTRAL 2027 Yokohama, and rockin'on sonic
