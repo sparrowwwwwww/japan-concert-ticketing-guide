@@ -1,8 +1,8 @@
 # Japan Concert Ticketing & Stadium Compatibility Matrix (2026–2027 Open Dataset)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264016.svg)](https://doi.org/10.5281/zenodo.25264016)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264016.svg)](https://doi.org/10.5281/zenodo.25264016) [![Harvard Dataverse](https://img.shields.io/badge/Harvard_Dataverse-tixvoy-A51C30)](https://dataverse.harvard.edu/dataverse/tixvoy)
 
-An open, structured reference dataset maintained by **[TIXVOY Research](https://tixvoy.com/en)** (archived on CERN Zenodo at [`10.5281/zenodo.25264016`](https://zenodo.org/records/25264016)) documenting overseas fan eligibility, `+81` SMS verification barriers, credit card acceptance, digital ticket transfer rules, and dome/stadium seating mechanics across Japan's live entertainment ecosystem.
+An open, structured reference dataset maintained by **[TIXVOY Research](https://tixvoy.com/en)** (archived on **CERN Zenodo** at [`10.5281/zenodo.25264016`](https://zenodo.org/records/25264016) and **Harvard Dataverse** at [`dataverse.harvard.edu/dataverse/tixvoy`](https://dataverse.harvard.edu/dataverse/tixvoy)) documenting overseas fan eligibility, `+81` SMS verification barriers, credit card acceptance, digital ticket transfer rules, and dome/stadium seating mechanics across Japan's live entertainment ecosystem.
 
 - **Machine-Readable Data & Press Study:**
   - [`price-study-2027.html`](https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/price-study-2027.html) & [`data/japan_concert_price_spread_2027.json`](data/japan_concert_price_spread_2027.json) — 7,474-listing empirical study of regional dome price spreads (`-38.2%` to `-65.6%`) & Sunday Shinkansen discounts (`-62.6%`)
