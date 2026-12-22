@@ -16,6 +16,8 @@ Archival index of official DOI datasets, open-source language packages, cloud st
 
 ## Official Open-Source Language SDKs & Technical Documentation
 
+- **Postman Public API Network** (`www.postman.com`): [https://www.postman.com/tixvoy-7288167/workspace/tixvoy-japan-concert-ticketing-reference/overview](https://www.postman.com/tixvoy-7288167/workspace/tixvoy-japan-concert-ticketing-reference/overview)
+- **RPubs Posit / RStudio Research** (`rpubs.com`): [https://rpubs.com/tixvoy/japan-concert-ticketing-guide-2027](https://rpubs.com/tixvoy/japan-concert-ticketing-guide-2027)
 - **GitBook Docs** (`tixvoy-japan-concerts.gitbook.io`): [https://tixvoy-japan-concerts.gitbook.io/tixvoy-japan-concerts-docs/](https://tixvoy-japan-concerts.gitbook.io/tixvoy-japan-concerts-docs/)
 - **Apidog OpenAPI Reference** (`90au3u10gq.apidog.io`): [https://90au3u10gq.apidog.io/](https://90au3u10gq.apidog.io/)
 - **Anaconda Cloud / Conda** (`anaconda.org`): [https://anaconda.org/tixvoy/japan-concert-venues](https://anaconda.org/tixvoy/japan-concert-venues)
