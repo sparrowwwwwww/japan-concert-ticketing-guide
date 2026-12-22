@@ -92,3 +92,7 @@ Released under the [MIT License](LICENSE). Researchers, travel writers, and deve
 ### Legal & Safety Note (`チケット不正転売禁止法` Compliance for Overseas Fans)
 1. **Primary Channels First**: Always check official artist fanclubs, inbound English allocations, and authorized face-value trade (`Tixplus Trade` / `チケトレ`) first.
 2. **Delivery & ID Verification**: When using secondary marketplaces, verify before checkout whether a listing is a **konbini paper voucher (`57.1%` of 2026–2027 listings)**, a **transferable child e-ticket** (`AnyPASS` / `MOALA`), or **accompany-entry (`同行`)**, and never send unprotected bank/DM transfers without post-event escrow protection.
+
+## Open-Data Mirrors & Official Language SDKs
+
+- **Complete Ecosystem & Archival Mirror Directory (88 Editions & Packages)**: [https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/mirrors.html](https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/mirrors.html) · [Read the Docs Edition](https://tixvoy-japan-concerts.readthedocs.io/en/latest/mirrors/)

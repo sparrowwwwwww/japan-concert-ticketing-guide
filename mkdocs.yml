@@ -4,3 +4,4 @@ site_description: Empirical reference for 2027 Japan stadium & dome concert lott
 docs_dir: gitbook
 nav:
   - 2027 Japan Concert Ticketing Guide: README.md
+  - Open-Data Mirrors & SDKs: mirrors.md
