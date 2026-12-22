@@ -17,6 +17,7 @@ Archival index of official DOI datasets, open-source language packages, cloud st
 ## Official Open-Source Language SDKs & Technical Documentation
 
 - **GitBook Docs** (`tixvoy-japan-concerts.gitbook.io`): [https://tixvoy-japan-concerts.gitbook.io/tixvoy-japan-concerts-docs/](https://tixvoy-japan-concerts.gitbook.io/tixvoy-japan-concerts-docs/)
+- **Apidog OpenAPI Reference** (`90au3u10gq.apidog.io`): [https://90au3u10gq.apidog.io/](https://90au3u10gq.apidog.io/)
 - **Anaconda Cloud / Conda** (`anaconda.org`): [https://anaconda.org/tixvoy/japan-concert-venues](https://anaconda.org/tixvoy/japan-concert-venues)
 - **LuaRocks Registry** (`luarocks.org`): [https://luarocks.org/modules/sparrowwwwwww/japan-concert-venues](https://luarocks.org/modules/sparrowwwwwww/japan-concert-venues)
 - **Swift Package Index** (`swiftpackageindex.com`): [https://swiftpackageindex.com/sparrowwwwwww/JapanConcertVenues](https://swiftpackageindex.com/sparrowwwwwww/JapanConcertVenues)
