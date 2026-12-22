@@ -16,6 +16,11 @@ Archival index of official DOI datasets, open-source language packages, cloud st
 
 ## Official Open-Source Language SDKs & Technical Documentation
 
+- **GitBook Docs** (`tixvoy-japan-concerts.gitbook.io`): [https://tixvoy-japan-concerts.gitbook.io/tixvoy-japan-concerts-docs/](https://tixvoy-japan-concerts.gitbook.io/tixvoy-japan-concerts-docs/)
+- **Anaconda Cloud / Conda** (`anaconda.org`): [https://anaconda.org/tixvoy/japan-concert-venues](https://anaconda.org/tixvoy/japan-concert-venues)
+- **LuaRocks Registry** (`luarocks.org`): [https://luarocks.org/modules/sparrowwwwwww/japan-concert-venues](https://luarocks.org/modules/sparrowwwwwww/japan-concert-venues)
+- **Swift Package Index** (`swiftpackageindex.com`): [https://swiftpackageindex.com/sparrowwwwwww/JapanConcertVenues](https://swiftpackageindex.com/sparrowwwwwww/JapanConcertVenues)
+- **Bump.sh OpenAPI Reference** (`bump.sh`): [https://bump.sh/tixvoy/doc/japan-concert-ticketing](https://bump.sh/tixvoy/doc/japan-concert-ticketing)
 - **github.com / Awesome 日本知识库合并 PR** (`noheartpen.github.io`): [https://noheartpen.github.io/awesome-japanese-study-tools/share/japan-live-concert-konbini-ticketing-japanese-guide.html](https://noheartpen.github.io/awesome-japanese-study-tools/share/japan-live-concert-konbini-ticketing-japanese-guide.html)
 - **github.io** (`sparrowwwwwww.github.io`): [https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/](https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/)
 - **gist.github.com** (`gist.github.com`): [https://gist.github.com/sparrowwwwwww/b45d57b9e0833659f232fd0806ff66ec](https://gist.github.com/sparrowwwwwww/b45d57b9e0833659f232fd0806ff66ec)
@@ -43,6 +48,7 @@ Archival index of official DOI datasets, open-source language packages, cloud st
 
 ## Cloud Static Atlases & Cross-Border Reference Mirrors
 
+- **SourceHut Pages** (`tixvoy.srht.site`): [https://tixvoy.srht.site/](https://tixvoy.srht.site/)
 - **google.com** (`sites.google.com`): [https://sites.google.com/view/tixvoy-japan-concerts](https://sites.google.com/view/tixvoy-japan-concerts)
 - **pages.dev** (`japan-dome-concert-guide.pages.dev`): [https://japan-dome-concert-guide.pages.dev/](https://japan-dome-concert-guide.pages.dev/)
 - **vercel.app** (`japan-live-venue-ticketing-atlas.vercel.app`): [https://japan-live-venue-ticketing-atlas.vercel.app/](https://japan-live-venue-ticketing-atlas.vercel.app/)
@@ -60,6 +66,8 @@ Archival index of official DOI datasets, open-source language packages, cloud st
 
 ## Regional Editorial Guides (EN / JA / ZH / KO) & Verified Directories
 
+- **Issuu Digital Press** (`issuu.com`): [https://issuu.com/tixvoy](https://issuu.com/tixvoy)
+- **Issuu 2027 5-Dome Study** (`issuu.com`): [https://issuu.com/tixvoy/docs/2027_japan_5-dome_concert_ticketing_regional_pri](https://issuu.com/tixvoy/docs/2027_japan_5-dome_concert_ticketing_regional_pri)
 - **blogspot.com** (`tixvoy-japan-concerts.blogspot.com`): [https://tixvoy-japan-concerts.blogspot.com/2026/12/2027-japan-5-dome-arena-concert.html](https://tixvoy-japan-concerts.blogspot.com/2026/12/2027-japan-5-dome-arena-concert.html)
 - **naver.com** (`blog.naver.com`): [https://blog.naver.com/tixvoyjapan](https://blog.naver.com/tixvoyjapan)
 - **wordpress.com** (`tixvoyjapan.wordpress.com`): [https://tixvoyjapan.wordpress.com/2026/12/22/2027-japan-5-dome-concert-ticketing-konbini-guide/](https://tixvoyjapan.wordpress.com/2026/12/22/2027-japan-5-dome-concert-ticketing-konbini-guide/)
