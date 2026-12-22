@@ -1,5 +1,5 @@
 site_name: 2027 Japan Concert Ticketing & Post-FamiPort Reference
-site_url: https://tixvoy.com/en
+site_url: https://tixvoy-japan-concerts.readthedocs.io/en/latest/
 site_description: Empirical reference for 2027 Japan stadium & dome concert lotteries (BTS, Fujii Kaze), +81 SMS verification rules, and post-FamiPort convenience store voucher issuance.
 docs_dir: gitbook
 nav:
