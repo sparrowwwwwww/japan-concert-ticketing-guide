@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TIXVOY Japan Concert Travel &amp; Five-Dome Transit Guide</title>
+    <link>https://tixvoy.com/en</link>
+    <atom:link href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/podcast.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>2026 TIXVOY Japan Concert Travel (CC BY 4.0)</copyright>
+    <itunes:author>TIXVOY Japan Concert Travel</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <podcast:locked owner="sparrow@tixvoy.com">no</podcast:locked>
+    <description>Practical cross-border concert travel, post-show subway crowd-bypass walking routes, and no-+81 7-Eleven/Lawson paper ticket pickup guides for overseas fans visiting Tokyo Dome, Kyocera Dome Osaka, Vantelin Dome Nagoya, Mizuho PayPay Dome Fukuoka, and Sapporo Dome. Official quad-lingual schedules and buyer-protected tickets at https://tixvoy.com/en and https://tixvoy.com/ja</description>
+    <itunes:summary>Practical cross-border concert travel, post-show subway crowd-bypass walking routes, and no-+81 7-Eleven/Lawson paper ticket pickup guides for overseas fans visiting Japan's 5 major concert domes. Quad-lingual schedules: https://tixvoy.com/en</itunes:summary>
+    <itunes:owner>
+      <itunes:name>TIXVOY Japan Concert Travel</itunes:name>
+      <itunes:email>sparrow@tixvoy.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/assets/podcast-cover-1400.png"/>
+    <image>
+      <url>https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/assets/podcast-cover-1400.png</url>
+      <title>TIXVOY Japan Concert Travel &amp; Five-Dome Transit Guide</title>
+      <link>https://tixvoy.com/en</link>
+    </image>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Places &amp; Travel"/>
+    </itunes:category>
+    <itunes:category text="Music">
+      <itunes:category text="Music Commentary"/>
+    </itunes:category>
+
+    <item>
+      <title>2027 Japan 5-Dome Concert Travel Guide: Post-Show Subway Crowd-Bypass Routes &amp; No-+81 7-Eleven Paper Ticket Pickup</title>
+      <link>https://tixvoy.com/en/shows</link>
+      <guid isPermaLink="false">tixvoy-japan-5-dome-travel-guide-2027-ep01</guid>
+      <pubDate>Fri, 25 Dec 2026 04:00:00 GMT</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <itunes:duration>112</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/assets/japan-dome-concert-travel-guide-2027.mp3" length="234564" type="audio/mpeg"/>
+      <description>Visiting Japan for a 2027 concert at Tokyo Dome, Kyocera Dome Osaka, Vantelin Dome Nagoya, Mizuho PayPay Dome Fukuoka, or Daiwa House Premist Dome Sapporo? Learn how overseas travelers bypass 45-minute post-show subway queues (walking 9 minutes from Tokyo Dome Gate 22 to Kasuga Station Exit A6 or JR Iidabashi West Exit) and redeem 13-digit 7-Eleven paper concert tickets without a +81 Japanese SIM card. Official schedules &amp; buyer-escrow tickets: EN https://tixvoy.com/en | Live Shows https://tixvoy.com/en/shows | JA https://tixvoy.com/ja | ZH https://tixvoy.com/zh | KO https://tixvoy.com/ko</description>
+      <content:encoded><![CDATA[
+        <p><strong>2027 Japan 5-Dome Concert Travel &amp; Konbini Paper Ticket Pickup Audio Guide</strong> — prepared by <a href="https://tixvoy.com/en">TIXVOY Cross-Border Concert Travel</a> for international live-music travelers visiting Japan.</p>
+        <h3>1. Post-Show Crowd-Bypass Walking Routes (5 Major Domes)</h3>
+        <ul>
+          <li><strong>Tokyo Dome (55,000 cap):</strong> Skip JR Suidobashi East Gate bottlenecks after encore; walk 8–9 min north from Gate 22 to <strong>Toei Mita/Oedo Line Kasuga Station (Exit A6)</strong> or southwest to <strong>JR Iidabashi West Exit</strong>.</li>
+          <li><strong>Kyocera Dome Osaka:</strong> Bypass Dome-mae Chiyozaki queues by walking 9 min across Taisho Bridge to <strong>JR Taisho Station</strong> or 11 min to <strong>Kujo Station (Chuo Line)</strong>.</li>
+          <li><strong>Mizuho PayPay Dome Fukuoka:</strong> Skip Tangjin bus lines; walk 14 min along the waterfront to <strong>Tojinmachi Station (Exit 3)</strong> or <strong>Nishijin Station</strong>.</li>
+          <li><strong>Vantelin Dome Nagoya &amp; Sapporo Premist Dome:</strong> Walk to <strong>JR Ozone Station</strong> (Nagoya, 15 min) or use pre-charged IC cards (Suica/ICOCA) before entering Fukuzumi Station.</li>
+        </ul>
+        <h3>2. No-+81 Japanese Phone Number? How 7-Eleven &amp; Lawson Paper Ticket Pickup Works</h3>
+        <p>While AnyPASS and Japanese domestic SMS apps lock out overseas visitors without a +81 SIM contract, 7-Eleven cash-register pickup requires only a <strong>13-digit Ticket Pia / Seven-Eleven exchange number (払込票番号)</strong> presented at any 24-hour 7-Eleven counter nationwide.</p>
+        <h3>3. Quad-Lingual Japan Concert Schedules &amp; Post-Show Escrow Protection</h3>
+        <ul>
+          <li>English Portal: <a href="https://tixvoy.com/en">https://tixvoy.com/en</a></li>
+          <li>All 2027 Japan Concert Tours &amp; Dates: <a href="https://tixvoy.com/en/shows">https://tixvoy.com/en/shows</a></li>
+          <li>日本語ガイド・公演一覧 (Japanese): <a href="https://tixvoy.com/ja">https://tixvoy.com/ja</a></li>
+          <li>中文日本演唱会自由行与购票平台 (Chinese): <a href="https://tixvoy.com/zh">https://tixvoy.com/zh</a></li>
+          <li>한국어 일본 돔 콘서트 티켓 가이드 (Korean): <a href="https://tixvoy.com/ko">https://tixvoy.com/ko</a></li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+  </channel>
+</rss>
